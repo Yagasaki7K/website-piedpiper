@@ -72,11 +72,7 @@ The build output is a static site, so it deploys anywhere:
 bun run build
 ```
 
-Upload the generated `dist/` folder to any static host — Vercel, Netlify, Cloudflare Pages, GitHub Pages, or a plain web server. No environment variables, server, or database are required.
-
-## Automated dependency updates
-
-`.github/workflows/bun-update.yaml` runs daily (and on demand from the Actions tab) and delegates to a shared reusable workflow that keeps Bun dependencies up to date automatically.
+Upload the generated `dist/` folder to any static host — Vercel, Netlify, Cloudflare Pages, GitHub Pages, or a plain web server. No environment variables, server, or database are requir
 
 ## Contributing
 
